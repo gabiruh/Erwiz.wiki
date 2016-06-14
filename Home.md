@@ -21,6 +21,9 @@ Erviz helps you create relational database schema very easily just by writing a 
 
 * Write the relations in predefined Format.
 * Run by using  
-    ./erviz.sh -i your_model.txt -o graph.dot
+
+    ``./erviz.sh -i your_model.txt -o graph.dot``
+
 * Then run this to get png image
-    ./convert-files.sh graph.dot
+
+    ``./convert-files.sh graph.dot``
